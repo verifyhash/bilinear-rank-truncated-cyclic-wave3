@@ -1,0 +1,33 @@
+{
+  "title": "Explicit Bilinear Multiplication Tensors for Truncated, Cyclic, Negacyclic, and Primary Jet Algebras over F_2, F_3, and F_5 (Wave 3)",
+  "upload_type": "software",
+  "description": "51 explicitly verified bilinear multiplication tensors (50 symmetric with U=V) over F_2, F_3, and F_5 via the Symmetric Curve Boundary-Jet Theorem on H_3/F_3, E_16/F_9, and E_10/F_5, plus maximal curve towers (X_20/F_9, E_36/F_25, P^1/F_4, P^1/F_8, P^1/F_25) and characteristic-p CRT factorizations: consecutive new symmetric upper bounds for F_3 T_14..T_27 (42..94) and C_27, C_27^- (94), C_18^- (54), C_21/C_21^- (62), F_2 C_12 (29), C_18 (54), C_20 (68), C_24 (79), C_28 (92), and F_5 T_6..T_11 (12..27), C_35/C_35^- (100), C_40^- (114).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "algebraic curves",
+    "Hermitian curve",
+    "Riemann-Roch",
+    "finite fields",
+    "truncated polynomial multiplication",
+    "cyclic convolution",
+    "negacyclic convolution",
+    "jet rings"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/bilinear-rank-truncated-cyclic-wave3/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
